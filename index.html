@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The RGB Game</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <link rel="icon" href="file.ico" type="image/x-icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+<body>
+    <main class="container">
+        <h1>The <span style="color: red;">R</span><span style="color: green;">G</span><span style="color: blue;">B</span> Game</h1>          
+        <div class="color-box" id="colorBox" aria-label="Color to guess"></div>
+        <h2 id="rgbValue" aria-live="polite">RGB Code: (???, ???, ???)</h2>
+        <div class="difficulty-toggle" aria-label="Select difficulty level">
+            <button id="easyMode" class="toggle-btn active" aria-pressed="true">Easy Mode</button>
+            <button id="hardMode" class="toggle-btn" aria-pressed="false">Hard Mode</button>
+            <button id="reverseMode" class="toggle-btn" aria-pressed="false">Reverse Mode</button>
+        </div>
+        <div class="options easy-options">
+            <button class="option-btn" id="option1" aria-label="Option 1"></button>
+            <button class="option-btn" id="option2" aria-label="Option 2"></button>
+            <button class="option-btn" id="option3" aria-label="Option 3"></button>
+        </div>
+        <div class="options hard-options">
+            <div class="row">
+                <label for="rInput" style="color:red"><i class="bi bi-arrow-up" id="rArrUp"></i><i class="bi bi-check" id="rRight"></i><i class="bi bi-arrow-down" id="rArrDown"></i>Red:</label>
+                <input type="number" id="rInput" min="0" max="255" value="0" aria-label="Input red value">
+                <label for="gInput" style="color:green"><i class="bi bi-arrow-up" id="gArrUp"></i><i class="bi bi-check" id="gRight"></i><i class="bi bi-arrow-down" id="gArrDown"></i>Green:</label>
+                <input type="number" id="gInput" min="0" max="255" value="0" aria-label="Input green value">
+                <label for="bInput" style="color:blue"><i class="bi bi-arrow-up" id="bArrUp"></i><i class="bi bi-check" id="bRight"></i><i class="bi bi-arrow-down" id="bArrDown"></i>Blue:</label>
+                <input type="number" id="bInput" min="0" max="255" value="0" aria-label="Input blue value">
+                <button id="guessBtn" aria-label="Submit RGB guess">Guess!</button>
+            </div>
+        </div>
+        <div class="options reverse-options">
+            <button class="option-btn color-box" id="option1" aria-label="Option 1"></button>
+            <button class="option-btn color-box" id="option2" aria-label="Option 2"></button>
+            <button class="option-btn color-box" id="option3" aria-label="Option 3"></button>
+        </div>
+        <p id="result" role="alert"></p>
+        <button id="newGame" aria-label="Start a new game">New Game</button>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
